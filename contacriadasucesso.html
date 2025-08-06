@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Conta Criada</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #7f788d;
+      font-family: Arial, sans-serif;
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .mensagem-container {
+      background-color: #ffffff;
+      padding: 40px 30px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    .mensagem-container h1 {
+      color: black;
+      margin-bottom: 20px;
+    }
+
+    .mensagem-container button {
+      padding: 12px 25px;
+      background-color: #0477fa;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .mensagem-container button:hover {
+      background-color: #012f64;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="mensagem-container">
+    <h1>Conta criada com sucesso!</h1>
+    <form action="painel_login.html">
+      <button type="submit">Ir para Login</button>
+    </form>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        * {
+            box-sizing: border-box;
+        }
+        h2{
+            color: black;
+            font-family: arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        body {
+            font-family: arial, sans-serif;
+            background-color: #7f788d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="email"] {
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 12px;
+            background-color: #0477fa;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #012f64;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>CRIAR CONTA</h2>
+        <form action="processarcriarconta.php" method="POST">
+
+            <label for="novousuario">Nome de Usuario:</label>
+            <input type="text" id="novousuario" name="novousuario" required>
+
+            <label for="email">email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="criarsenha">Digite uma senha:</label>
+            <input type="password" id="criarsenha" name="criarsenha" required>
+
+            <label for="confirmarsenha">Confirme sua Senha:</label>
+            <input type="password" id="corfirmarsenha" name="confirmarsenha" required>
+            <button type="submit">Criar Conta</button> 
+        </form>
+
+    </div>
+</body>
+</html>
